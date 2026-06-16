@@ -1,0 +1,18 @@
+{
+    "include": [
+        {
+            "keyboard": "rivkey",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=\"-DINIT_EE_HANDS_LEFT\"",
+            "name": "rivkey_vial_left"
+        },
+        {
+            "keyboard": "rivkey",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=\"-DINIT_EE_HANDS_RIGHT\"",
+            "name": "rivkey_vial_right"
+        }
+    ]
+}
