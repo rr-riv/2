@@ -1,1 +1,9 @@
+name: Build QMK Firmware
 
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    uses: qmk/.github/.github/workflows/build-qmk-firmware.yml@main
+    with:
+      keymap-path: "."
