@@ -1,9 +1,5 @@
-name: Build QMK Firmware
-
-on: [push, workflow_dispatch]
-
-jobs:
   build:
-    uses: qmk/.github/.github/workflows/build-qmk-firmware.yml@main
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3
     with:
-      keymap-path: "."
+      board: "akdk_bt1"
+      shield: "rivkey_left rivkey_right"
