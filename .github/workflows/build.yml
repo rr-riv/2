@@ -1,5 +1,10 @@
+name: Build Keyboard Firmware
+
+on:
+  push:
+    branches:
+      - "**"
+
+jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3
-    with:
-      board: "akdk_bt1"
-      shield: "rivkey_left rivkey_right"
+    uses: sekigon-gonnoc/vial-keymap-c-editor/.github/workflows/build-keymap.yml@main
